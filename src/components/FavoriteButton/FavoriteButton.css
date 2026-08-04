@@ -1,0 +1,2 @@
+﻿.favorite-button { display: inline-grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(17, 17, 17, 0.12); background: rgba(247, 245, 240, 0.86); color: var(--color-black); cursor: pointer; }
+.favorite-button--active { color: var(--color-jade-700); }

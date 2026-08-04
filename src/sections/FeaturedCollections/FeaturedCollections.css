@@ -1,0 +1,12 @@
+﻿.featured-collections { background: var(--color-white); }
+.featured-collections__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.collection-card { position: relative; min-height: 480px; overflow: hidden; color: var(--color-white); }
+.collection-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 30%, rgba(0,0,0,0.7)); }
+.collection-card img { width: 100%; height: 100%; object-fit: cover; transition: transform var(--transition-slow); }
+.collection-card:hover img { transform: scale(1.04); }
+.collection-card div { position: absolute; z-index: 1; inset: auto 22px 24px; }
+.collection-card p { color: rgba(255,255,255,0.72); font-size: 12px; text-transform: uppercase; }
+.collection-card h3 { margin: 6px 0 8px; font-size: 28px; }
+.collection-card span { color: rgba(255,255,255,0.78); }
+@media (max-width: 980px) { .featured-collections__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .featured-collections__grid { grid-template-columns: 1fr; } .collection-card { min-height: 360px; } }

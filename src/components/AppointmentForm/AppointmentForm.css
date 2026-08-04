@@ -1,0 +1,8 @@
+﻿.appointment-form { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.appointment-form label { display: grid; gap: 8px; color: var(--color-gray); font-size: 13px; }
+.appointment-form input, .appointment-form select, .appointment-form textarea { width: 100%; padding: 14px 12px; border: 1px solid var(--color-light-gray); background: var(--color-white); color: var(--color-black); font: inherit; }
+.appointment-form__full, .appointment-form__error, .appointment-form__success { grid-column: 1 / -1; }
+.appointment-form__error { color: #9d2f24; margin: 0; }
+.appointment-form__success { color: var(--color-jade-700); margin: 0; }
+.appointment-form button { justify-self: start; }
+@media (max-width: 680px) { .appointment-form { grid-template-columns: 1fr; } }

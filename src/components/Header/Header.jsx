@@ -22,9 +22,9 @@ export default function Header() {
 
   return (
     <header className={headerClass}>
-      <Link className="site-header__brand" to="/" aria-label="璞衡 Jade Maison 首頁">
-        <span className="site-header__mark">璞</span>
-        <span>Jade Maison</span>
+      <Link className="site-header__brand" to="/" aria-label="青玥｜QINGYUE首頁">
+        <span className="site-header__mark">玥</span>
+        <span>QINGYUE</span>
       </Link>
       <nav className="site-header__nav" aria-label="主要導覽">
         {routes.slice(1).map((route) => <NavLink key={route.path} to={route.path}>{route.label}</NavLink>)}
@@ -36,7 +36,7 @@ export default function Header() {
       </div>
       <div className={`mobile-menu ${open ? "mobile-menu--open" : ""}`} role="dialog" aria-modal="true" aria-label="行動導覽">
         <button className="icon-button mobile-menu__close" aria-label="關閉選單" onClick={() => setOpen(false)}><X size={22} /></button>
-        <Link className="mobile-menu__brand" to="/" onClick={() => setOpen(false)}>Jade Maison</Link>
+        <Link className="mobile-menu__brand" to="/" onClick={() => setOpen(false)}>QINGYUE</Link>
         {routes.map((route) => <NavLink key={route.path} to={route.path} onClick={() => setOpen(false)}>{route.label}</NavLink>)}
       </div>
     </header>

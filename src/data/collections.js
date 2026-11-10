@@ -22,7 +22,7 @@
   },
   {
     id: "necklace",
-    name: "高級珠寶",
+    name: "特殊其他擺件",
     englishName: "High Jewelry",
     description: "為重要時刻製作的博物館式收藏珠寶。",
     image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=82"

@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="site-footer__inner">
         <div>
-          <Link className="site-footer__brand" to="/">璞衡 Jade Maison</Link>
+          <Link className="site-footer__brand" to="/">青玥｜QINGYUE</Link>
           <p>以翡翠為主角的高級珠寶品牌，專注天然玉石、安靜比例與世代收藏。</p>
         </div>
         <nav aria-label="頁尾導覽">

@@ -11,7 +11,7 @@ import AppointmentSection from "../sections/AppointmentSection/AppointmentSectio
 export default function HomePage() {
   return (
     <>
-      <SEO title="天然翡翠高級珠寶" description="璞衡 Jade Maison 是高級翡翠玉珠寶品牌，提供天然 A 貨翡翠、私人鑑賞與珠寶訂製服務。" jsonLd={{ "@context": "https://schema.org", "@type": "Organization", name: "璞衡 Jade Maison" }} />
+      <SEO title="天然翡翠高級珠寶" description="璞衡 Jade Maison 是高級翡翠玉珠寶牌，提供天然 A 貨翡翠、私人鑑賞與珠寶訂製服務。" jsonLd={{ "@context": "https://schema.org", "@type": "Organization", name: "璞衡 Jade Maison" }} />
       <HeroSection />
       <BrandStatement />
       <FeaturedCollections />

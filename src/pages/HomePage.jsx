@@ -7,10 +7,11 @@ import CraftsmanshipSection from "../sections/CraftsmanshipSection/Craftsmanship
 import JadeDetailSection from "../sections/JadeDetailSection/JadeDetailSection.jsx";
 import SelectedJewelry from "../sections/SelectedJewelry/SelectedJewelry.jsx";
 import AppointmentSection from "../sections/AppointmentSection/AppointmentSection.jsx";
+import "./HomePage.css";
 
 export default function HomePage() {
   return (
-    <>
+    <div className="home-page">
       <SEO title="天然翡翠高級珠寶" description="璞衡 Jade Maison 是高級翡翠玉珠寶牌，提供天然 A 貨翡翠、私人鑑賞與珠寶訂製服務。" jsonLd={{ "@context": "https://schema.org", "@type": "Organization", name: "璞衡 Jade Maison" }} />
       <HeroSection />
       <BrandStatement />
@@ -19,6 +20,6 @@ export default function HomePage() {
       <JadeDetailSection />
       <SelectedJewelry />
       <AppointmentSection />
-    </>
+    </div>
   );
 }
